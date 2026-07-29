@@ -135,7 +135,7 @@ CODSOFT_TASK1/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-link>
+git clone <https://github.com/Krish5523/CODSOFT_TASK1>
 ```
 
 ### 2. Open the project folder
